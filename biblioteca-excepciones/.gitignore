@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.js
+*.map
+*.d.ts
+.DS_Store
+.vscode/settings.json
+.idea/
+*.log
+coverage/
+.env
+.env.local
